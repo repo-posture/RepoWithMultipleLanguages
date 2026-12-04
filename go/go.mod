@@ -119,7 +119,7 @@ require (
 	github.com/grpc-ecosystem/grpc-gateway/v2 v2.16.0
 	github.com/grpc-ecosystem/go-grpc-middleware v1.4.0
 	go.opentelemetry.io/otel v1.16.0
-	go.opentelemetry.io/otel/sdk v1.16.0
+	go.opentelemetry.io/otel/sdk v1.47.1-0.20261102082644-9c507082cd98
 	github.com/getsentry/sentry-go v0.22.0
 	github.com/rs/zerolog v1.29.1
 	go.uber.org/fx v1.19.3
